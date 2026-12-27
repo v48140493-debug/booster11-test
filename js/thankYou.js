@@ -1,7 +1,5 @@
 // Google Apps Script manzili (/exec bilan tugaydi)
-const SHEET_URL = "https://script.google.com/macros/s/AKfycbwLdFHA_c7xOFpW2T9sHYRh1zQXRhY5A_2awO_Y2D5No6UcfckUxe4mtcfVtezWNYDL/exec;";
-
-const title = document.getElementById("statusTitle");
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwLdFHA_c7xOFpW2T9sHYRh1zQXRhY5A_2awO_Y2D5No6UcfckUxe4mtcfVtezWNYDL/exec";const title = document.getElementById("statusTitle");
 const text = document.getElementById("statusText");
 const retry = document.getElementById("retry");
 const next = document.getElementById("next");
